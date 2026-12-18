@@ -236,6 +236,8 @@ h2+p {
     background: rgb(218, 245, 218);
     width: 200px;
     height: 200px;
+    display: block;
+    margin: auto;
     text-align: center;
     padding: 50px;
     font-size: 170px;
